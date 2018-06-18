@@ -1,3 +1,5 @@
+Released 13 June 2018.
+
 
 * Added StandardDistribution type (represents Standard Normal Distribution);
 * optimized generating random samples from Normal Distribution;
