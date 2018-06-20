@@ -1,4 +1,4 @@
-Upcoming release.
+Released 20 June 2018.
 
 * Add Interquartile range for Summary Statistics;
 * fixed binomial coefficient calculation for k > n;
